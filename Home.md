@@ -81,6 +81,10 @@ For further API details and call tests, you can go to our [Apiary doc](http://do
 ***
 #Data, Models, and more Data
 ##Models
+###UML
+The UML design utilizes three models that include college football **conferences**, **teams**, and **players**. Ideally, the relationships to each model are designed for a player to only belong to one team and conference, a team to only belong to one conference and possess zero to many players, and a conference to contain zero to many teams and players. These models will be able to be a blueprint to populate the model’s webpage links with the many attributes associated with the model.
+
+![](http://cfdb.me/UML.pdf)
 
 ***
 ##Source Gathering
