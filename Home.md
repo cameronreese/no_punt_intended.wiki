@@ -99,6 +99,7 @@ The team model includes the attributes _team name, location, roster, schedule, h
 Each player model’s attributes include _player name, jersey number, player’s position, team they play for, height, weight_, and _hometown_. In the future, the model _may_ include statistics for each player during the season that will be pulled from the database table that includes each player’s statistics. There are other potential attributes to be added depending on the backend process of pulling more information on the players. Other links like articles that include the player, webpages with information on the player, and social media aspects that are associated with the athlete. This can provide information that represents the impact a player has on their respective team.
 
 _Note on the UML_
+
 At the moment, the UML is a basic overview that will interact with the database to extract the correct data and correspond to the API based off the types of the models and their associated relationships to each model. There are possibilities of adding more models and deleting other models to the UML design to create a better correspondence to the API.
 
 ***
