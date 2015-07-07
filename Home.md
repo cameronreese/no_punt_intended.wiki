@@ -2,9 +2,25 @@
 
 
 ***
-#Font End
+#Front End
 ***
 ##Layout
+***
+##Mechanics of the Front End
+###DataTables
+**Our data tables**
+The front end data management is mostly done with a package imported with JS/CSS called dataTables for jQuery. This table along with Bootstrap's help of mobile first front-end framework allows for a very adaptive table. The current website has (6) hardcoded dataTables, (3) that represent the schedules of the (3) model teams, and (3) other tables that represent the conference stats, player stats, and team stats. 
+
+Each of these tables are sortable and searchable because of the dataTable structure which can be seen in the multiple javaScript dataTable files. These files create a table and add in various functions to implement the tables to include the search and sortable features. We followed the references to DataTables from [datatables.net](https://www.datatables.net/) which can be used to modify and add more to the tables. Another reference we followed is from [Bootstrap](https://www.getbootstrap.com/) which can be useful to add additional front end design preferences to html.
+
+**Where they are and how we set them up**
+All of the html files that are within the site can be found in our [GitHub](https://github.com/cameronreese/no_punt_intended/tree/master/dataTables/data-tables-bootstrap-3). This folder also includes the css files for both bootstrap and dataTables, images for the ascending and descending images for the tables, and js files for jquery, bootstrap, and dataTables. 
+
+The tables themselves include the schedules of various teams (purdue_schedule, clemson_schedule, and ut_schedule) and the various model tables (conferenceTable, teamTable, and playerTable). All of these tables are initialized by the call $(‘#nameOfTable’).DataTable(). The additional calls within DataTable are ({ "sDom": "<'row'<'col-xs-6'T><'col-xs-6'f>r>t<'row'<'col-xs-6'i><'col-xs-6'p>>",  and  “sPaginationType": "bootstrap" }); which allow for the search, sort ability, and pagination of the table. A side note is that these tables are inside a container as a class with the additional bootstrap modifications such as table-striped and table-bordered as usual. Right now all info is statically generated. In the future it will be dynamically generated.
+
+**Future Intentions for these tables**
+A next step for this project is to include links from within the table, such as the player’s schedule and team roster, which would return to the player’s team schedule for the viewer to see when the player will play. This will be done by including a link in the html code within the table that will link to the appropriate table similarly to the front end design of linking pages together. The issue will come with knowing the appropriate team roster or schedule to link to which most likely could be done by reading in the key value’s id of the player, such as Key:{Nick Jordan} teamValue:{University of Texas}. Then the link can take the viewer to the correct team roster or schedule. 
+
 ***
 ##Bootstrap
 
@@ -73,4 +89,3 @@ There are currently (9) unit tests, (3) per API function for functions in models
 Using Slack as a main post and general communication for team. 
 
 Slack domain is [GrayBeards](https://graybeards.slack.com/messages/no_punt_intended/), project channel is no_punt_intended.
-
