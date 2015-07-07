@@ -96,7 +96,7 @@ The team model includes the attributes _team name, location, roster, schedule, h
 
 ###Player Model and Data
 
-Each player model’s attributes include player name, jersey number, player’s position, team they play for, height, weight, and hometown. In the future, the model will include statistics for each player during the season that will be pulled from the database table that includes each player’s statistics. There are other potential attributes to be added depending on the backend process of pulling more information on the players. Other links like articles that include the player, webpages with information on the player, and social media aspects that are associated with the athlete. This can provide information that represents the impact a player has on their respective team.
+Each player model’s attributes include _player name, jersey number, player’s position, team they play for, height, weight_, and _hometown_. In the future, the model _may_ include statistics for each player during the season that will be pulled from the database table that includes each player’s statistics. There are other potential attributes to be added depending on the backend process of pulling more information on the players. Other links like articles that include the player, webpages with information on the player, and social media aspects that are associated with the athlete. This can provide information that represents the impact a player has on their respective team.
 
 ***
 ##Source Gathering
