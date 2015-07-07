@@ -129,6 +129,8 @@ For unit testing so far we have tests.py calling the APIs externally. The models
 
 There are currently (9) unit tests, (3) per API function for functions in models.py.
 
+Coverage is being implemented on the unit tests and is currently passing. However, the data being pulled from the API is from static json that is currently being hardcoded into the models.py file.
+
 ***
 #Collaboration 
 Using Slack as a main post and general communication for team. 
