@@ -28,9 +28,6 @@ The tables themselves include the schedules of various teams (purdue_schedule, c
 A next step for this project is to include links from within the table, such as the player’s schedule and team roster, which would return to the player’s team schedule for the viewer to see when the player will play. This will be done by including a link in the html code within the table that will link to the appropriate table similarly to the front end design of linking pages together. The issue will come with knowing the appropriate team roster or schedule to link to which most likely could be done by reading in the key value’s id of the player, such as Key:{Nick Jordan} teamValue:{University of Texas}. Then the link can take the viewer to the correct team roster or schedule. 
 
 ***
-##Bootstrap
-
-***
 #Back End
 ##Hosting
 Openstack on Rackspace is where the site is being hosted. Using Apache2 web server as the web server. All the website files and API files reside on this server.
