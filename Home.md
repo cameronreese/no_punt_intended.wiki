@@ -34,7 +34,30 @@ There is no database currently created. Right now there is only static json that
 
 There are currently (3) APIs implemented. One for getting each model type of data. The API paths work as such:
 
-For requesting 
+For each model there is a GET api call which you can call by asking for an individual instance of the model type. Alternately you can request for all of the instances of a model type by requesting using a certain keyword.
+
+The API hands you back the data requested in as a json object.
+
+Template for calling a player:
+
+`http://cfdb.me:5000/punt/players/<string:player_name>`
+
+For player_name you need to enter their first and last name using '%20' in place of any spaces.
+
+To retrieve all players, you use "players" as the player_name.
+
+Template for calling a team:
+
+`http://cfdb.me:5000/punt/teams/<string:team_name>`
+
+To retrieve all teams, you use "teams" as the team_name.
+
+Template for calling a conference:
+
+`http://cfdb.me:5000/punt/conf/<string:conf_name>`
+
+To retrieve all conferences, you use "conf" as the conf_name.
+
 
 ***
 #Data Source Gathering
