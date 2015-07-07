@@ -1,10 +1,11 @@
 #Wiki
 
-
-***
 #Front End
-***
 ##Website Layout
+###Conceptual Layout 
+The layout and design of the website was first conceptually mapped out, and a rough draft version was drawn out on paper. From here, a pre-made bootstrap template was picked based on how well it fit with our desired layout. The template was cut and edited, and pieces of code that were not applicable to the desired website design were deleted, leaving the bare minimum pieces of code that were applicable to our design. From here, the draft design was reviewed, and the remaining non-implemented parts of the design were brought to light.
+
+###Implementation of Concept
 ***
 ##Mechanics of the Front End
 ###DataTables
