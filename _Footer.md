@@ -1,1 +1,1 @@
-That's all for now folks!
+That's all fro now folks!
