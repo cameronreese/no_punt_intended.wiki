@@ -64,5 +64,6 @@ For further API details and call tests, you can go to our [Apiary doc](http://do
 #Data Source Gathering
 ***
 #Unit Testing
+For unit testing so far we have tests.py calling the APIs externally. The models.py is running on the web server listening 
 ***
 #Collaboration 
