@@ -6,6 +6,8 @@
 The layout and design of the website was first conceptually mapped out, and a rough draft version was drawn out on paper. From here, a pre-made bootstrap template was picked based on how well it fit with our desired layout. The template was cut and edited, and pieces of code that were not applicable to the desired website design were deleted, leaving the bare minimum pieces of code that were applicable to our design. From here, the draft design was reviewed, and the remaining non-implemented parts of the design were brought to light.
 
 ###Implementation of Concept
+Referencing the Bootstrap pre-made template, a base page model was created that consisted of the custom **"College Football Database"** title, followed by a navigation bar that linked to the three main pages: _Home_, _NCAA FBS_, and _About_. The base model then had a scrolling white block with various text and column options, followed by a white page footer. A grassy field background was created and added to the base model background, to be implemented on every page throughout the site. This base model was used to create each of the subsequent pages needed to complete the layout design.
+
 ***
 ##Mechanics of the Front End
 ###DataTables
