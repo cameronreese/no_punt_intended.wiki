@@ -64,6 +64,13 @@ For further API details and call tests, you can go to our [Apiary doc](http://do
 #Data Source Gathering
 ***
 #Unit Testing
-For unit testing so far we have tests.py calling the APIs externally. The models.py is running on the web server listening 
+For unit testing so far we have tests.py calling the APIs externally. The models.py is running on the web server listening for API calls. tests.py makes the API call and compares the result it gets from the API call with a known good, if they are the same then the test passes. 
+
+There are currently (9) unit tests, (3) per API function for functions in models.py.
+
 ***
 #Collaboration 
+Using Slack as a main post and general communication for team. 
+
+Slack domain is [GrayBeards](https://graybeards.slack.com/messages/no_punt_intended/), project channel is no_punt_intended.
+
