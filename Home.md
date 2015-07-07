@@ -104,6 +104,10 @@ At the moment, the UML is a basic overview that will interact with the database 
 
 ***
 ##Source Gathering
+For the backend side of this project, the Python language was used to write the code to be able to get the data needed to populate the datasets in the website.  A Python library called **BeautifulSoup** was used to make the scraping of the webpages easier. The data for the teams and players was found on two different websites, with team data coming from 
+
+cfbdatawarehouse.com and player data coming from cfbstats.com.  A snippet of code of pulling data from cfbstats taken from stackoverflow.com was used as a basis for grabbing the player data from one player at a time and since all the data that was being scraped was in table form it was relatively easy to get to it. This code output the player’s stats for the specific year of 2014 which included their number, name, position played, year in school, height, weight, hometown, and last school played at. A dictionary was built for all teams and their specific URL unique identifier so that the URL’s could be traversed to grab all the player’s data at one time.  Having the ability to go through all the players specific URL’s enabled the implementation to be able to create a text file with all the players and their stats separated by their team names.  
+
 ***
 #Unit Testing
 For unit testing so far we have tests.py calling the APIs externally. The models.py is running on the web server listening for API calls. tests.py makes the API call and compares the result it gets from the API call with a known good, if they are the same then the test passes. 
