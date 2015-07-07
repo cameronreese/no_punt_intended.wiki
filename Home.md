@@ -8,6 +8,14 @@ The layout and design of the website was first conceptually mapped out, and a ro
 ###Implementation of Concept
 Referencing the Bootstrap pre-made template, a base page model was created that consisted of the custom **"College Football Database"** title, followed by a navigation bar that linked to the three main pages: _Home_, _NCAA FBS_, and _About_. The base model then had a scrolling white block with various text and column options, followed by a white page footer. A grassy field background was created and added to the base model background, to be implemented on every page throughout the site. This base model was used to create each of the subsequent pages needed to complete the layout design.
 
+
+###Layout Implementation
+The layout of the website begins at the root: the _Home_ page. From here, a navigation bar allows the user to travel to the _NCAA FBS_ and the _About_ pages. An additional navigation bar holds links to _Conferences Table, Teams Table_, and _Players Table_ web pages. From the first navigation bar, The _Home_ page consists of a brief, visually appealing intro to the site, while the _NCAA FBS_ page consists of the list of NCAA FBS Division 1 conferences, with all the teams listed under each conference. Each of these conferences and teams lists are made of links to an individual profile page for the conference and for each of the teams. 
+
+The _Conference Profile_ page holds statistical data about the selected conference, and lists each team in the conference, also with a link to each of the team's profiles. The _Team Profile_ page holds statistical data about the selected team, including the team schedule for the upcoming year and the previous year's team roster. The roster lists links of each of the players on the roster that link to an individual _Player Profile_ page for the selected player. The player profile page shows data about the selected player, including the name, number, photo, height, weight, etc. for the player, and also includes links back to the player's team profile. The final page on the first navigation bar is the _About_ page, which holds information about the website design team: the **Graybeards**. This page gives the team bio and stats, along with a personal bio and the stats for each team member. 
+
+For the second navigation bar, it holds each of the tables, the first page is the _Conferences Table_ page, which has a sortable table holding all of the conferences, along with the relevant sortable data. The next page is the _Teams Table_ page, holding a sortable table holding all of the teams in the NCAA FBS division, along with their relevant sortable data. The final page on this navigation bar is the _Players Table_ page, which holds a sortable table listing all players from all teams, along with their relevant sortable pieces of data. 
+
 ***
 ##Mechanics of the Front End
 ###DataTables
