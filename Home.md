@@ -58,6 +58,7 @@ Template for calling a conference:
 
 To retrieve all conferences, you use "conf" as the conf_name.
 
+For further API details and call tests, you can go to our [Apiary doc](http://docs.punt.apiary.io/#)
 
 ***
 #Data Source Gathering
