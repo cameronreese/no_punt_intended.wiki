@@ -95,7 +95,7 @@ For further API details and call tests, you can go to our [Apiary doc](http://do
 #Data, Models, and more Data
 ##Models
 ###UML
-The UML design utilizes three models that include college football **conferences**, **teams**, and **players**. Ideally, the relationships to each model are designed for a player to only belong to one team and conference, a team to only belong to one conference and possess zero to many players, and a conference to contain zero to many teams and players. These models will be able to be a blueprint to populate the model’s webpage links with the many attributes associated with the model.
+The UML design utilizes three models that include college football **conferences**, **teams**, and **players**. Ideally, the relationships to each model are designed for a player to only belong to one team and conference, a team to only belong to one conference and possess zero to many players, and a conference to contain zero to many teams and players. These models will be able to be a blueprint to populate the model’s webpage links with the many attributes associated with the model. Additionally to come,there will be a games model to complete the relationship between teams and games to create a 2015 schedule for each team to complete our UML design. This provides the user with an idea of upcoming games they could attend or watch on the television at the designated time.
 
 [See the UML for yourself!](http://cfdb.me/UML.pdf)
 
@@ -110,6 +110,10 @@ The team model includes the attributes _team name, location, roster, schedule, h
 ###Player Model and Data
 
 Each player model’s attributes include _player name, jersey number, player’s position, team they play for, height, weight_, and _hometown_. In the future, the model _may_ include statistics for each player during the season that will be pulled from the database table that includes each player’s statistics. There are other potential attributes to be added depending on the backend process of pulling more information on the players. Other links like articles that include the player, webpages with information on the player, and social media aspects that are associated with the athlete. This can provide information that represents the impact a player has on their respective team.
+
+###Database Models.py and fillDB.py
+
+The models.py file has been given a total makeover. This model now allows the api handler calls to interact with the database to retrieve the appropriate data that is unique to each model. The database URI is set up with the dialect corresponding to mysql, driver being controlled by pymysql, and finally using the root user with the appropriate password to connect to a local host. After the database is officially set up, the fillDB.py file populates the data that has been scraped through the backend process. Inside the backend contains multiple json files by the names of player, team, conf, and games(temporarily unavailable) that will be essential to filling the appropriate fields within each model.
 
 _Note on the UML_
 
