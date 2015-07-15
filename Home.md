@@ -54,7 +54,7 @@ On our conference table, the idea of listing out the conference's list of teams 
 
 **Updates to table: Player table loading issue**
 
-Our player database is very large which causes strain on filling in the data table for over 14,000 college football players. Currently, our player table wants to load in all the players first (which takes a significant amount of time) then apply the data table additions such as the filter search, sorting, and pagination which is not ideal on the client side. Our idea is to allow server-side processing to only upload our page size of 50 players per pagination page while the server continues to process and upload the rest of the database behind scenes.
+Our player database is very large which causes strain on filling in the data table for over 14,000 college football players. Currently, our player table wants to load in all the players first (which takes a significant amount of time) then apply the data table additions such as the filter search, sorting, and pagination which is not ideal on the client side. Our idea is to allow server-side processing (with Ajax) to only upload our page size of 50 players per pagination page while the server continues to process and upload the rest of the database behind scenes.
 
 ***
 #Back End
