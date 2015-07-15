@@ -20,8 +20,8 @@ The _Conference Profile_ page holds statistical data about the selected conferen
 
 For the second navigation bar, it holds each of the tables, the first page is the _Conferences Table_ page, which has a sortable table holding all of the conferences, along with the relevant sortable data. The next page is the _Teams Table_ page, holding a sortable table holding all of the teams in the NCAA FBS division, along with their relevant sortable data. The final page on this navigation bar is the _Players Table_ page, which holds a sortable table listing all players from all teams, along with their relevant sortable pieces of data. 
 
-As for phase two, using the base.html page, there was a lot of work that went in to changing each piece of static data into a dynamic API call, that would go and retrieve the appropriate information needed to populate the paper with the proper data. Each page had variables associated with it that had to be referenced in order to call the appropriate API call and retireve that information that was needed.
-***
+As for phase two, using the base.html page, there was a lot of work that went in to changing each piece of static data into a dynamic API call, that would go and retrieve the appropriate information needed to populate the paper with the proper data. Each page had variables associated with it that had to be referenced in order to call the appropriate API call and retrieve that information that was needed.
+
 ##Mechanics of the Front End
 ###DataTables
 **Our data tables**
