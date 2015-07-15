@@ -46,7 +46,7 @@ With the website becoming based on dynamic loading from API calls, the data tabl
 
 **Updates to table: Responsive**
 
-An addition added was the data tables being responsive to mobile or tablet devices. The tag (<div class="table-responsive">) is added above the table as well as to the (document).ready(function()), "responsive" : true, to allow the tables to shrink down and add a bottom scroll bar to fit a larger table on smaller devices. Future projects can update this feature to include FooTables which break down the table for smaller devices to add a drop down feature for each row that includes the broken off data from the large columns.
+An addition added was the data tables being responsive to mobile or tablet devices. The tag "<div class="table-responsive">" is added above the table as well as to the (document).ready(function()), "responsive" : true, to allow the tables to shrink down and add a bottom scroll bar to fit a larger table on smaller devices. Future projects can update this feature to include FooTables which break down the table for smaller devices to add a drop down feature for each row that includes the broken off data from the large columns.
 
 **Updates to table: Modals**
 
