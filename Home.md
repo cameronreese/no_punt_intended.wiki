@@ -50,7 +50,11 @@ An addition added was the data tables being responsive to mobile or tablet devic
 
 **Updates to table: Modals**
 
-On our conference table, the idea of listing out the conference's list of teams on the table didn't make sense, so the idea of a modal came up. This puts a modal button in the table, <button type="button" data-toggle="modal">. This allows the user to click the modal button and the modal body will pop up with the selected conference's teams which are linkable to their pages by attaching the http link with the name of the team by adding {{team.name}} to the href. For more information about modals, reference [bootstrap-examples](http://getbootstrap.com/javascript/) and scroll down to the modal's section.
+On our conference table, the idea of listing out the conference's list of teams on the table didn't make sense, so the idea of a modal came up. This puts a modal button in the table, <button type="button" data-toggle="modal">. This allows the user to click the modal button and the modal body will pop up with the selected conference's teams which are linkable to their pages by attaching the http link with the name of the team by adding {{team.name}} to the href. For more information about modals, reference [bootstrap-examples](http://getbootstrap.com/javascript/) and scroll down to the modal's section.  
+
+**Updates to table: Player table loading issue**
+
+Our player database is very large which causes strain on filling in the data table for over 14,000 college football players. Currently, our player table wants to load in all the players first (which takes a significant amount of time) then apply the data table additions such as the filter search, sorting, and pagination which is not ideal on the client side. Our idea is to allow server-side processing to only upload our page size of 50 players per pagination page while the server continues to process and upload the rest of the database behind scenes.
 
 ***
 #Back End
