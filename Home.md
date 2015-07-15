@@ -121,11 +121,15 @@ The team model includes the attributes _team name, location, roster, schedule, h
 
 ###Player Model and Data
 
-Each player model’s attributes include _player name, jersey number, player’s position, team they play for, height, weight_, and _hometown_. In the future, the model _may_ include statistics for each player during the season that will be pulled from the database table that includes each player’s statistics. There are other potential attributes to be added depending on the backend process of pulling more information on the players. Other links like articles that include the player, webpages with information on the player, and social media aspects that are associated with the athlete. This can provide information that represents the impact a player has on their respective team.
+Each player model’s attributes include player name, jersey number, player’s position, team they play for, height, weight_, and _hometown_. In the future, the model _may_ include statistics for each player during the season that will be pulled from the database table that includes each player’s statistics. There are other potential attributes to be added depending on the backend process of pulling more information on the players. Other links like articles that include the player, webpages with information on the player, and social media aspects that are associated with the athlete. This can provide information that represents the impact a player has on their respective team.
 
-###Database Models.py and fillDB.py
+###Games Model and Data 
 
-The models.py file has been given a total makeover. This model now allows the api handler calls to interact with the database to retrieve the appropriate data that is unique to each model. The database URI is set up with the dialect corresponding to mysql, driver being controlled by pymysql, and finally using the root user with the appropriate password to connect to a local host. After the database is officially set up, the fillDB.py file populates the data that has been scraped through the backend process. Inside the backend contains multiple json files by the names of player, team, conf, and games(temporarily unavailable) that will be essential to filling the appropriate fields within each model.
+For the games model, the attributes are identified as game id, home team, away team, date, time, and location. These columns in the games entity qualify as an official college football game to be played during the 2015 season. From this model, a table called schedule will be created by the many-to-many relationship between games and teams. Creating this schedule also allows each team model on the webpage to display their upcoming 2015 games.
+
+###Database
+
+The models.py file has been given a total makeover. This model now allows the api handler calls to interact with the database to retrieve the appropriate data that is unique to each model. The database URI is set up with the dialect corresponding to mysql, driver being controlled by pymysql, and finally using the root user with the appropriate password to connect to a local host's port to the database. After the database is officially set up, the fillDB.py file populates the data that has been scraped through the backend process. Inside the backend contains multiple json files by the names of player, team, conf, and games that will be essential to filling the appropriate fields within each model.
 
 _Note on the UML_
 
