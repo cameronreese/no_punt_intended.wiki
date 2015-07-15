@@ -40,6 +40,18 @@ The tables themselves include the schedules of various teams (purdue_schedule, c
 
 A next step for this project is to include links from within the table, such as the player’s schedule and team roster, which would return to the player’s team schedule for the viewer to see when the player will play. This will be done by including a link in the html code within the table that will link to the appropriate table similarly to the front end design of linking pages together. The issue will come with knowing the appropriate team roster or schedule to link to which most likely could be done by reading in the key value’s id of the player, such as Key:{Nick Jordan} teamValue:{University of Texas}. Then the link can take the viewer to the correct team roster or schedule. 
 
+**Dynamic loading for tables**
+
+With the website becoming based on dynamic loading from API calls, the data tables need to be automatically filled in. This is done by a for loop call in the html, such as {{% for team in conf.teamset %}} <print out data to table> {{% endfor %}}. This will go through all teams within that selected conference and be able to print out their attributes to the table, dynamically. This is continued similarly for all the entire tables looping through teams, conferences, and players to display to correct data.
+
+**Updates to table: Responsive**
+
+An addition added was the data tables being responsive to mobile or tablet devices. The tag <div class="table-responsive"> is added above the table as well as to the (document).ready(function()), "responsive" : true, to allow the tables to shrink down and add a bottom scroll bar to fit a larger table on smaller devices. Future projects can update this feature to include FooTables which break down the table for smaller devices to add a drop down feature for each row that includes the broken off data from the large columns.
+
+**Updates to table: Modals**
+
+On our conference table, the idea of listing out the conference's list of teams on the table didn't make sense, so the idea of a modal came up. This puts a modal button in the table, <button type="button" data-toggle="modal">. This allows the user to click the modal button and the modal body will pop up with the selected conference's teams which are linkable to their pages by attaching the http link with the name of the team by adding {{team.name}} to the href. For more information about modals, reference [bootstrap-examples](http://getbootstrap.com/javascript/) and scroll down to the modal's section.
+
 ***
 #Back End
 ##Hosting
