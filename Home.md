@@ -4,6 +4,7 @@
 ##Website Layout
 ###Conceptual Layout 
 The layout and design of the website was first conceptually mapped out, and a rough draft version was drawn out on paper. From here, a pre-made bootstrap template was picked based on how well it fit with our desired layout. The template was cut and edited, and pieces of code that were not applicable to the desired website design were deleted, leaving the bare minimum pieces of code that were applicable to our design. From here, the draft design was reviewed, and the remaining non-implemented parts of the design were brought to light.
+
 For phase two, we sat down to figure out the proper way to turn all of our static images into dynamic templates. The only static pages that were left were the index and about pages, leaving the three dynamic table pages, which held the conference table, team table, and player table, as well as the dynamic profile pages for each conference, team, and player. 
 
 ###Implementation of Concept
@@ -19,7 +20,7 @@ The _Conference Profile_ page holds statistical data about the selected conferen
 For the second navigation bar, it holds each of the tables, the first page is the _Conferences Table_ page, which has a sortable table holding all of the conferences, along with the relevant sortable data. The next page is the _Teams Table_ page, holding a sortable table holding all of the teams in the NCAA FBS division, along with their relevant sortable data. The final page on this navigation bar is the _Players Table_ page, which holds a sortable table listing all players from all teams, along with their relevant sortable pieces of data. 
 
 As for phase two, using the base.html page, there was a lot of work that went in to changing each piece of static data into a dynamic API call, that would go and retrieve the appropriate information needed to populate the paper with the proper data. Each page had variables associated with it that had to be referenced in order to call the appropriate API call and retrieve that information that was needed.
-
+***#### 
 ##Mechanics of the Front End
 ###DataTables
 **Our data tables**
