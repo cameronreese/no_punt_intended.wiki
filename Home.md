@@ -160,7 +160,7 @@ After getting the text file with all the players and their individual stats, the
 #Unit Testing
 For unit testing so far we have tests.py calling the APIs externally. The models.py is running on the web server listening for API calls. tests.py makes the API call and compares the result it gets from the API call with a known good, if they are the same then the test passes. The tests include testing of the player data from the API call of 3 individual players, with 3 different tests performed on each player.  For the conference unit tests, there are 3 separate conferences that have 5 different tests being run on each conference.  Finally there are unit tests for the team data of 3 separate teams, which includes 4 different tests of each team.
 
-There are currently (39) unit tests, (~3) per API function for functions in models.py.
+There are currently (36) unit tests, (~3) per API function for functions in models.py.
 
 Coverage is being implemented on the unit tests and is currently passing. However, the data being pulled from the API is from static json that is currently being hardcoded into the models.py file.
 
