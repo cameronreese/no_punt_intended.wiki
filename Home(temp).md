@@ -1,10 +1,10 @@
-### College Football DB ### 
+### College Football DB
 
 [College Football Data Base](cfdb.me)
 
-## GrayBeards ## 
+## GrayBeards 
 
-## Group Members: ## 
+## Group Members:
 
 * Cameron Reese [@cameronreese](https://github.com/cameronreese)
 * Nick Jordan [@nickcjordan](https://github.com/nickcjordan)
