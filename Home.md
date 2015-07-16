@@ -1,6 +1,6 @@
 ### College Football DB
 
-[College Football Data Base](https://cfdb.me)
+[College Football Data Base](https://www.cfdb.me)
 
 ## GrayBeards 
 
