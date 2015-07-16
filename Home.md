@@ -1,4 +1,4 @@
-### College Football DB
+# College Football DB
 
 [College Football Data Base](http://cfdb.me/)
 
